@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/kewin/Documents/kuni/bebebubu/list/build/src",
+  "command": "/usr/bin/g++  -I/home/kewin/Documents/kuni/bebebubu/list/includes/. -g -std=gnu++17 -o CMakeFiles/main.dir/main.cpp.o -c /home/kewin/Documents/kuni/bebebubu/list/src/main.cpp",
+  "file": "/home/kewin/Documents/kuni/bebebubu/list/src/main.cpp",
+  "output": "src/CMakeFiles/main.dir/main.cpp.o"
+},
+{
+  "directory": "/home/kewin/Documents/kuni/bebebubu/list/build/tests",
+  "command": "/usr/bin/g++  -I/home/kewin/Documents/kuni/bebebubu/list/tests/../gtest -g -std=gnu++17 -o CMakeFiles/gtest.dir/__/gtest/gtest-all.cc.o -c /home/kewin/Documents/kuni/bebebubu/list/gtest/gtest-all.cc",
+  "file": "/home/kewin/Documents/kuni/bebebubu/list/gtest/gtest-all.cc",
+  "output": "tests/CMakeFiles/gtest.dir/__/gtest/gtest-all.cc.o"
+},
+{
+  "directory": "/home/kewin/Documents/kuni/bebebubu/list/build/tests",
+  "command": "/usr/bin/g++  -I/home/kewin/Documents/kuni/bebebubu/list/tests/../includes -I/home/kewin/Documents/kuni/bebebubu/list/tests/../gtest -I/home/kewin/Documents/kuni/bebebubu/list/includes/. -g -std=gnu++17 -o CMakeFiles/test.dir/test_main.cpp.o -c /home/kewin/Documents/kuni/bebebubu/list/tests/test_main.cpp",
+  "file": "/home/kewin/Documents/kuni/bebebubu/list/tests/test_main.cpp",
+  "output": "tests/CMakeFiles/test.dir/test_main.cpp.o"
+},
+{
+  "directory": "/home/kewin/Documents/kuni/bebebubu/list/build/tests",
+  "command": "/usr/bin/g++  -I/home/kewin/Documents/kuni/bebebubu/list/tests/../includes -I/home/kewin/Documents/kuni/bebebubu/list/tests/../gtest -I/home/kewin/Documents/kuni/bebebubu/list/includes/. -g -std=gnu++17 -o CMakeFiles/test.dir/test_list.cpp.o -c /home/kewin/Documents/kuni/bebebubu/list/tests/test_list.cpp",
+  "file": "/home/kewin/Documents/kuni/bebebubu/list/tests/test_list.cpp",
+  "output": "tests/CMakeFiles/test.dir/test_list.cpp.o"
+},
+{
+  "directory": "/home/kewin/Documents/kuni/bebebubu/list/build/tests",
+  "command": "/usr/bin/g++  -I/home/kewin/Documents/kuni/bebebubu/list/tests/../includes -I/home/kewin/Documents/kuni/bebebubu/list/tests/../gtest -I/home/kewin/Documents/kuni/bebebubu/list/includes/. -g -std=gnu++17 -o CMakeFiles/test.dir/test_arrlist.cpp.o -c /home/kewin/Documents/kuni/bebebubu/list/tests/test_arrlist.cpp",
+  "file": "/home/kewin/Documents/kuni/bebebubu/list/tests/test_arrlist.cpp",
+  "output": "tests/CMakeFiles/test.dir/test_arrlist.cpp.o"
+}
+]

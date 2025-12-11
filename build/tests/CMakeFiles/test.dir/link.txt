@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/test.dir/test_main.cpp.o CMakeFiles/test.dir/test_list.cpp.o CMakeFiles/test.dir/test_arrlist.cpp.o -o test  libgtest.a -lpthread 
